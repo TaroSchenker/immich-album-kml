@@ -1,0 +1,69 @@
+{
+  "id": "album-patagonia-2026",
+  "albumName": "Patagonia & Andes <2026>",
+  "description": "Autumn hikes & glaciers — test <script>alert(1)</script> & ]]> escaping",
+  "assets": [
+    {
+      "id": "asset-002",
+      "originalFileName": "IMG_002_glacier.jpg",
+      "fileCreatedAt": "2026-04-12T15:30:00Z",
+      "exifInfo": {
+        "latitude": -50.4957,
+        "longitude": -73.0531,
+        "altitude": 215.4,
+        "dateTimeOriginal": "2026-04-12T15:30:00Z",
+        "description": "Perito Moreno overlook <bright & windy>\u0007",
+        "city": "El Calafate",
+        "state": "Santa Cruz",
+        "country": "Argentina",
+        "make": "Fujifilm",
+        "model": "X-T5"
+      }
+    },
+    {
+      "id": "asset-001",
+      "originalFileName": "IMG_001_trailhead.jpg",
+      "fileCreatedAt": "2026-04-11T09:15:00Z",
+      "exifInfo": {
+        "latitude": -49.3315,
+        "longitude": -72.8863,
+        "altitude": 405.0,
+        "dateTimeOriginal": "2026-04-11T09:15:00Z",
+        "description": "Fitz Roy trailhead",
+        "city": "El Chaltén",
+        "state": "Santa Cruz",
+        "country": "Argentina",
+        "make": "Fujifilm",
+        "model": "X-T5"
+      }
+    },
+    {
+      "id": "asset-003-no-gps",
+      "originalFileName": "IMG_003_indoor.jpg",
+      "fileCreatedAt": "2026-04-11T20:00:00Z",
+      "exifInfo": {
+        "latitude": null,
+        "longitude": null,
+        "description": "Dinner indoors (no GPS)"
+      }
+    },
+    {
+      "id": "asset-004-null-island",
+      "originalFileName": "IMG_004_zero.jpg",
+      "fileCreatedAt": "2026-04-12T10:00:00Z",
+      "exifInfo": {
+        "latitude": 0.0,
+        "longitude": 0.0
+      }
+    },
+    {
+      "id": "asset-005-bad-lat",
+      "originalFileName": "IMG_005_corrupt.jpg",
+      "fileCreatedAt": "2026-04-12T11:00:00Z",
+      "exifInfo": {
+        "latitude": 123.45,
+        "longitude": -73.0
+      }
+    }
+  ]
+}

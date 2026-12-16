@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "immich-album-kml"
+version = "1.0.0"
+description = "Export GPS-tagged Immich photo albums to standards-compliant KML 2.2 and KMZ files"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Taro Schenker", email = "contact@kmlviewer.app" }]
+requires-python = ">=3.9"
+keywords = ["immich", "kml", "kmz", "gps", "photos", "gis", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/TaroSchenker/immich-album-kml"
+Repository = "https://github.com/TaroSchenker/immich-album-kml"
+"Browser KML Viewer" = "https://kmlviewer.app/"
+
+[project.scripts]
+immich-album-kml = "immich_album_kml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
